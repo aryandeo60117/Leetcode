@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/aryandeo60117/Leetcode/tree/master/0078-subsets) |
 | [1202-smallest-string-with-swaps](https://github.com/aryandeo60117/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aryandeo60117/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/aryandeo60117/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -86,4 +87,12 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/aryandeo60117/Leetcode/tree/master/2256-minimum-average-difference) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/aryandeo60117/Leetcode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/aryandeo60117/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
