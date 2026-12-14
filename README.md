@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0046-permutations](https://github.com/aryandeo60117/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/aryandeo60117/Leetcode/tree/master/0078-subsets) |
 | [1202-smallest-string-with-swaps](https://github.com/aryandeo60117/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryandeo60117/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -107,6 +108,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aryandeo60117/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0046-permutations](https://github.com/aryandeo60117/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/aryandeo60117/Leetcode/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
