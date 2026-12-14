@@ -1,37 +1,27 @@
 class Solution {
-public:
-    vector<vector<int>> ans;
-    vector<int> temp;
-    vector<bool> used;
-
-    void backtrack(vector<int>& nums) {
-
-        if (temp.size() == nums.size()) {
-            ans.push_back(temp);
+private:
+    void solve(vector<int>& nums, vector<vector<int>>& ans, int index) {
+        if (index >= nums.size()) {
+            ans.push_back(nums);
             return;
         }
 
-        for (int i = 0; i < nums.size(); i++) {
+        for (int i = index; i < nums.size(); i++) {
+            swap(nums[index], nums[i]);
 
-            if (used[i])
-                continue;
+            solve(nums, ans, index + 1);
 
-            used[i] = true;
-            temp.push_back(nums[i]);
-
-            backtrack(nums);
-
-            
-            temp.pop_back();
-            used[i] = false;
+            // Backtracking
+            swap(nums[index], nums[i]);
         }
     }
 
+public:
     vector<vector<int>> permute(vector<int>& nums) {
+        vector<vector<int>> ans;
+        int index = 0;
 
-        used.resize(nums.size(), false);
-
-        backtrack(nums);
+        solve(nums, ans, index);
 
         return ans;
     }
